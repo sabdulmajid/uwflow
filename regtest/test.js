@@ -7,6 +7,7 @@ import schedule from "/src/api/parse/schedule.js";
 import calendar from "/src/api/webcal.js";
 
 import graphqlUser from "/src/graphql/user.js";
+import graphqlSearch from "/src/graphql/search.js";
 
 export function setup() {
   return {};
@@ -14,6 +15,8 @@ export function setup() {
 
 export default function(data) {
   [
+    // GraphQL tests
+    graphqlSearch,
     // API tests
     emailRegister, emailLogin, facebookLogin,
     dump, transcript, schedule, calendar,
